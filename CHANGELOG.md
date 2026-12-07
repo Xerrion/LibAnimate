@@ -3,6 +3,19 @@
 ### 🚀 Features
 
 - Bundle LibStub directly in repo (#29)
+## 3.6.2 (2026-12-07)
+
+<!-- Release notes generated using configuration in .github/release.yml at master -->
+
+## What's Changed
+### 🐛 Bug Fixes
+* chore: update TOC Interface versions by @github-actions[bot] in https://github.com/Xerrion/LibAnimate/pull/81
+### ⚙️ Other Changes
+* ci: move PR labeler off pull_request_target by @Xerrion in https://github.com/Xerrion/LibAnimate/pull/83
+
+
+**Full Changelog**: https://github.com/Xerrion/LibAnimate/compare/3.6.1...3.6.2
+
 ## 3.6.1 (2026-11-18)
 
 <!-- Release notes generated using configuration in .github/release.yml at master -->
